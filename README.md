@@ -1,16 +1,17 @@
 # W2Corp
 
-Site oficial da W2Corp, publicado com GitHub Pages em https://w2corp.github.io
+Site da W2Corp em Jekyll, publicado no GitHub Pages em https://w2corp.github.io
 
-**Posicionamento:** Automação de operações para empresas que cansaram do trabalho manual.
-Dados, documentos e processos rodando sozinhos. Sem chatbot, sem atendimento, sem enrolação.
-
-## Pilares
-
-1. Documentos e processos
-2. Operações integradas
-3. Dados e relatórios
+Automação de operações para empresas que cansaram do trabalho manual: dados, documentos e processos rodando sozinhos.
 
 ## Estrutura
 
-- `index.html` — página única do site (HTML e CSS embutidos, sem dependências)
+- `index.html` — página inicial
+- `blog/index.html` — lista de posts
+- `_posts/` — posts em Markdown, no formato `AAAA-MM-DD-titulo.md`
+- `_layouts/` — moldes das páginas e dos posts
+- `assets/css/style.css` — tema Solarized Dark
+
+## Novo post
+
+Crie um arquivo em `_posts/` com front matter (`title`, `description`, `categories`) e o conteúdo em Markdown. O Jekyll gera a página, atualiza a lista do blog e o sitemap automaticamente.

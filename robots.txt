@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://w2corp.github.io/sitemap.xml

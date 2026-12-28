@@ -1,0 +1,24 @@
+---
+layout: default
+title: Blog W2Corp — Dicas de automação de operações
+description: Dicas práticas de automação de operações, documentos, dados e relatórios, com exemplos em Python.
+permalink: /blog/
+---
+<section class="page">
+  <div class="kicker sans">Blog</div>
+  <h1>Automação na <em>prática</em></h1>
+  <p class="lead">Dicas curtas e diretas para tirar o trabalho manual da sua operação, com exemplos que você pode testar hoje.</p>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list sans">
+    {% for post in site.posts %}
+    <li>
+      <div class="post-meta">{{ post.date | date: "%d/%m/%Y" }}</div>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="lead">Os primeiros posts estão a caminho.</p>
+  {% endif %}
+</section>

@@ -1,75 +1,8 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>W2Corp — Automação de operações</title>
-<meta name="description" content="Automação de operações para empresas que cansaram do trabalho manual. Dados, documentos e processos rodando sozinhos.">
-<style>
-  :root{
-    --bg:#002b36; --bg2:#073642; --card:#073642; --line:#0e4a5a;
-    --gold:#b58900; --gold2:#cb9b1a; --text:#eee8d5; --muted:#93a1a1;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-  header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
-    padding:18px 6vw;background:rgba(0,43,54,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .logo{font-size:1.35rem;letter-spacing:.18em;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-  .logo span{color:var(--gold)}
-  nav a{color:var(--muted);text-decoration:none;margin-left:28px;font-size:.92rem}
-  nav a:hover{color:var(--gold2)}
-  .btn{display:inline-block;background:linear-gradient(135deg,#cb9b1a,var(--gold));color:#002b36;text-decoration:none;
-    padding:14px 30px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .2s,box-shadow .2s}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(181,137,0,.30)}
-  .btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
-  section{padding:110px 6vw;max-width:1180px;margin:0 auto}
-  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:150px;
-    background:radial-gradient(900px 500px at 80% -10%,rgba(38,139,210,.18),transparent 60%),
-               radial-gradient(700px 420px at 0% 110%,rgba(42,161,152,.14),transparent 60%)}
-  .kicker{color:#2aa198;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;margin-bottom:26px}
-  h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.12;font-weight:600;max-width:15ch}
-  h1 em{color:var(--gold2);font-style:italic}
-  .hero p{color:var(--muted);font-size:1.18rem;max-width:56ch;margin:28px 0 38px}
-  .hero .actions{display:flex;gap:16px;flex-wrap:wrap}
-  .strip{display:flex;gap:14px;flex-wrap:wrap;margin-top:56px}
-  .strip span{border:1px solid var(--line);border-radius:999px;padding:8px 18px;color:var(--muted);font-size:.88rem}
-  h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.2;font-weight:600;max-width:22ch}
-  h2 em{color:var(--gold2)}
-  .lead{color:var(--muted);font-size:1.08rem;max-width:62ch;margin-top:18px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:52px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 30px;transition:border-color .2s,transform .2s}
-  .card:hover{border-color:rgba(42,161,152,.65);transform:translateY(-4px)}
-  .card .num{color:var(--gold);font-size:.85rem;letter-spacing:.3em}
-  .card h3{font-size:1.35rem;margin:14px 0 12px;font-weight:600}
-  .card p{color:var(--muted);font-size:.99rem}
-  .card ul{list-style:none;margin-top:18px}
-  .card li{color:var(--muted);font-size:.94rem;padding:6px 0 6px 22px;position:relative}
-  .card li::before{content:'—';color:var(--gold);position:absolute;left:0}
-  .pain{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}
-  .pain .inner{max-width:1180px;margin:0 auto}
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:52px;counter-reset:step}
-  .step{border-left:2px solid var(--gold);padding:6px 0 6px 24px}
-  .step h3{font-size:1.2rem;margin-bottom:10px}
-  .step p{color:var(--muted);font-size:.97rem}
-  .cta{text-align:center}
-  .cta h2{margin:0 auto}
-  .cta p{color:var(--muted);margin:20px auto 36px;max-width:52ch;font-size:1.08rem}
-  footer{border-top:1px solid var(--line);padding:36px 6vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:.9rem}
-  @media(max-width:640px){nav{display:none}section{padding:80px 6vw}}
-</style>
-</head>
-<body>
-<header class="sans">
-  <div class="logo">W2<span>CORP</span></div>
-  <nav>
-    <a href="#pilares">O que automatizamos</a>
-    <a href="#como-funciona">Como funciona</a>
-    <a href="#contato">Contato</a>
-  </nav>
-</header>
-
+---
+layout: default
+title: W2Corp — Automação de operações
+description: Automação de operações para empresas que cansaram do trabalho manual. Dados, documentos e processos rodando sozinhos.
+---
 <section class="hero">
   <div class="kicker sans">Automação de operações</div>
   <h1>Sua empresa não precisa de mais gente. Precisa de <em>menos trabalho manual.</em></h1>
@@ -134,10 +67,3 @@
   <p>Conte para a gente qual rotina mais consome tempo da sua equipe. Respondemos com um diagnóstico direto, sem compromisso.</p>
   <a class="btn sans" href="mailto:w2barreto@gmail.com?subject=Diagn%C3%B3stico%20W2Corp">Pedir um diagnóstico</a>
 </section>
-
-<footer class="sans">
-  <div>W2CORP — Automação de operações</div>
-  <div>Dados, documentos e processos rodando sozinhos.</div>
-</footer>
-</body>
-</html>

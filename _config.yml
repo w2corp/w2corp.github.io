@@ -1,0 +1,19 @@
+title: W2Corp
+description: Automação de operações para empresas que cansaram do trabalho manual. Dados, documentos e processos rodando sozinhos.
+url: "https://w2corp.github.io"
+lang: pt-BR
+timezone: America/Sao_Paulo
+permalink: /blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md

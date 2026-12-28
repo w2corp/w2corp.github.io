@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% feed_meta %}
+</head>
+<body>
+<header class="sans">
+  <div class="logo"><a href="{{ '/' | relative_url }}" style="color:inherit;text-decoration:none">W2<span>CORP</span></a></div>
+  <nav>
+    <a href="{{ '/#pilares' | relative_url }}">O que automatizamos</a>
+    <a href="{{ '/#como-funciona' | relative_url }}">Como funciona</a>
+    <a href="{{ '/blog/' | relative_url }}">Blog</a>
+    <a href="{{ '/#contato' | relative_url }}">Contato</a>
+  </nav>
+</header>
+{{ content }}
+<footer class="sans">
+  <div>W2CORP — Automação de operações</div>
+  <div>Dados, documentos e processos rodando sozinhos.</div>
+</footer>
+</body>
+</html>
