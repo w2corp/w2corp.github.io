@@ -71,3 +71,6 @@
   .post-content pre code{background:transparent;padding:0;color:#eee8d5}
   .post-cta{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px;margin-top:52px;text-align:center}
   .post-cta p{color:var(--muted);margin-bottom:22px}
+  .post-content a.btn{color:#002b36}
+  .home-posts .post-list{margin-top:40px}
+  .home-posts .more{margin-top:34px}
