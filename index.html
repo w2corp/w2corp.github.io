@@ -7,28 +7,28 @@
 <meta name="description" content="Automação de operações para empresas que cansaram do trabalho manual. Dados, documentos e processos rodando sozinhos.">
 <style>
   :root{
-    --bg:#070707; --bg2:#0d0d0d; --card:#111111; --line:#262626;
-    --gold:#d4af37; --gold2:#f0d27a; --text:#f5f1e6; --muted:#b8b2a4;
+    --bg:#002b36; --bg2:#073642; --card:#073642; --line:#0e4a5a;
+    --gold:#b58900; --gold2:#cb9b1a; --text:#eee8d5; --muted:#93a1a1;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
   .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
   header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
-    padding:18px 6vw;background:rgba(7,7,7,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .logo{font-size:1.35rem;letter-spacing:.18em;font-weight:700}
+    padding:18px 6vw;background:rgba(0,43,54,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .logo{font-size:1.35rem;letter-spacing:.18em;font-weight:700;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
   .logo span{color:var(--gold)}
   nav a{color:var(--muted);text-decoration:none;margin-left:28px;font-size:.92rem}
   nav a:hover{color:var(--gold2)}
-  .btn{display:inline-block;background:linear-gradient(135deg,var(--gold),#b8912a);color:#111;text-decoration:none;
+  .btn{display:inline-block;background:linear-gradient(135deg,#cb9b1a,var(--gold));color:#002b36;text-decoration:none;
     padding:14px 30px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .2s,box-shadow .2s}
-  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(212,175,55,.25)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(181,137,0,.30)}
   .btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
   section{padding:110px 6vw;max-width:1180px;margin:0 auto}
   .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:150px;
-    background:radial-gradient(900px 500px at 80% -10%,rgba(212,175,55,.16),transparent 60%),
-               radial-gradient(700px 420px at 0% 110%,rgba(212,175,55,.08),transparent 60%)}
-  .kicker{color:var(--gold);letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;margin-bottom:26px}
+    background:radial-gradient(900px 500px at 80% -10%,rgba(38,139,210,.18),transparent 60%),
+               radial-gradient(700px 420px at 0% 110%,rgba(42,161,152,.14),transparent 60%)}
+  .kicker{color:#2aa198;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;margin-bottom:26px}
   h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.12;font-weight:600;max-width:15ch}
   h1 em{color:var(--gold2);font-style:italic}
   .hero p{color:var(--muted);font-size:1.18rem;max-width:56ch;margin:28px 0 38px}
@@ -40,7 +40,7 @@
   .lead{color:var(--muted);font-size:1.08rem;max-width:62ch;margin-top:18px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:52px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 30px;transition:border-color .2s,transform .2s}
-  .card:hover{border-color:rgba(212,175,55,.55);transform:translateY(-4px)}
+  .card:hover{border-color:rgba(42,161,152,.65);transform:translateY(-4px)}
   .card .num{color:var(--gold);font-size:.85rem;letter-spacing:.3em}
   .card h3{font-size:1.35rem;margin:14px 0 12px;font-weight:600}
   .card p{color:var(--muted);font-size:.99rem}
