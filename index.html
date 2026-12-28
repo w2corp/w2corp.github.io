@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>W2Corp — Automação de operações</title>
+<meta name="description" content="Automação de operações para empresas que cansaram do trabalho manual. Dados, documentos e processos rodando sozinhos.">
+<style>
+  :root{
+    --bg:#070707; --bg2:#0d0d0d; --card:#111111; --line:#262626;
+    --gold:#d4af37; --gold2:#f0d27a; --text:#f5f1e6; --muted:#b8b2a4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+    padding:18px 6vw;background:rgba(7,7,7,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .logo{font-size:1.35rem;letter-spacing:.18em;font-weight:700}
+  .logo span{color:var(--gold)}
+  nav a{color:var(--muted);text-decoration:none;margin-left:28px;font-size:.92rem}
+  nav a:hover{color:var(--gold2)}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--gold),#b8912a);color:#111;text-decoration:none;
+    padding:14px 30px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(212,175,55,.25)}
+  .btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+  section{padding:110px 6vw;max-width:1180px;margin:0 auto}
+  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:150px;
+    background:radial-gradient(900px 500px at 80% -10%,rgba(212,175,55,.16),transparent 60%),
+               radial-gradient(700px 420px at 0% 110%,rgba(212,175,55,.08),transparent 60%)}
+  .kicker{color:var(--gold);letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;margin-bottom:26px}
+  h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.12;font-weight:600;max-width:15ch}
+  h1 em{color:var(--gold2);font-style:italic}
+  .hero p{color:var(--muted);font-size:1.18rem;max-width:56ch;margin:28px 0 38px}
+  .hero .actions{display:flex;gap:16px;flex-wrap:wrap}
+  .strip{display:flex;gap:14px;flex-wrap:wrap;margin-top:56px}
+  .strip span{border:1px solid var(--line);border-radius:999px;padding:8px 18px;color:var(--muted);font-size:.88rem}
+  h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.2;font-weight:600;max-width:22ch}
+  h2 em{color:var(--gold2)}
+  .lead{color:var(--muted);font-size:1.08rem;max-width:62ch;margin-top:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:52px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 30px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:rgba(212,175,55,.55);transform:translateY(-4px)}
+  .card .num{color:var(--gold);font-size:.85rem;letter-spacing:.3em}
+  .card h3{font-size:1.35rem;margin:14px 0 12px;font-weight:600}
+  .card p{color:var(--muted);font-size:.99rem}
+  .card ul{list-style:none;margin-top:18px}
+  .card li{color:var(--muted);font-size:.94rem;padding:6px 0 6px 22px;position:relative}
+  .card li::before{content:'—';color:var(--gold);position:absolute;left:0}
+  .pain{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}
+  .pain .inner{max-width:1180px;margin:0 auto}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:52px;counter-reset:step}
+  .step{border-left:2px solid var(--gold);padding:6px 0 6px 24px}
+  .step h3{font-size:1.2rem;margin-bottom:10px}
+  .step p{color:var(--muted);font-size:.97rem}
+  .cta{text-align:center}
+  .cta h2{margin:0 auto}
+  .cta p{color:var(--muted);margin:20px auto 36px;max-width:52ch;font-size:1.08rem}
+  footer{border-top:1px solid var(--line);padding:36px 6vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:.9rem}
+  @media(max-width:640px){nav{display:none}section{padding:80px 6vw}}
+</style>
+</head>
+<body>
+<header class="sans">
+  <div class="logo">W2<span>CORP</span></div>
+  <nav>
+    <a href="#pilares">O que automatizamos</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="kicker sans">Automação de operações</div>
+  <h1>Sua empresa não precisa de mais gente. Precisa de <em>menos trabalho manual.</em></h1>
+  <p>A W2Corp automatiza os dados, documentos e processos internos da sua empresa, para sua equipe parar de copiar planilha, digitar documento e montar relatório na mão.</p>
+  <div class="actions sans">
+    <a class="btn" href="mailto:ultron-machine@muse.ai?subject=Diagn%C3%B3stico%20W2Corp">Pedir um diagnóstico</a>
+    <a class="btn ghost" href="#pilares">Ver o que automatizamos</a>
+  </div>
+  <div class="strip sans">
+    <span>Sem chatbot</span><span>Sem atendimento automatizado</span><span>Sem enrolação</span>
+  </div>
+</section>
+
+<section class="pain">
+  <div class="inner">
+    <h2>O trabalho manual está <em>cobrando caro</em> da sua empresa</h2>
+    <p class="lead">Toda semana, alguém da sua equipe copia dados de um sistema para uma planilha, digita documento que já chegou pronto e monta o mesmo relatório na mão. São horas caras gastas em tarefa repetitiva, com erro humano no meio do caminho.</p>
+    <div class="grid sans">
+      <div class="card"><div class="num">01</div><h3>Horas perdidas</h3><p>Rotinas que consomem dias da equipe todo mês, sem gerar valor nenhum para o cliente.</p></div>
+      <div class="card"><div class="num">02</div><h3>Erro que custa dinheiro</h3><p>Número digitado errado, documento esquecido, relatório desatualizado. Decisão tomada no escuro.</p></div>
+      <div class="card"><div class="num">03</div><h3>Crescimento travado</h3><p>Para vender mais, você sente que precisa contratar mais gente só para dar conta da papelada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pilares">
+  <h2>Três pilares, <em>um fluxo só</em></h2>
+  <p class="lead">Documento que entra, processo que roda e relatório que sai: automatizamos o fluxo inteiro da sua operação interna.</p>
+  <div class="grid sans">
+    <div class="card">
+      <div class="num">PILAR 01</div>
+      <h3>Documentos e processos</h3>
+      <p>Propostas, contratos e formulários gerados e organizados automaticamente, sem ninguém redigitar nada.</p>
+      <ul><li>Propostas e contratos automáticos</li><li>Organização de arquivos e aprovações</li><li>Formulários que alimentam o processo</li></ul>
+    </div>
+    <div class="card">
+      <div class="num">PILAR 02</div>
+      <h3>Operações integradas</h3>
+      <p>Seus sistemas conversando entre si. Pedido, estoque e financeiro sincronizados, sem digitar a mesma coisa três vezes.</p>
+      <ul><li>Integração entre sistemas</li><li>Estoque e pedidos sincronizados</li><li>Alertas quando algo sai do trilho</li></ul>
+    </div>
+    <div class="card">
+      <div class="num">PILAR 03</div>
+      <h3>Dados e relatórios</h3>
+      <p>Relatório e dashboard prontos, atualizados sozinhos. Você decide com número fresco, não com planilha da semana passada.</p>
+      <ul><li>Relatórios automáticos semanais</li><li>Dashboards sempre atualizados</li><li>Planilhas que se alimentam sozinhas</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <h2>Como funciona</h2>
+  <div class="steps sans">
+    <div class="step"><h3>1. Diagnóstico</h3><p>Mapeamos onde sua equipe perde tempo com trabalho manual e quanto isso custa por mês.</p></div>
+    <div class="step"><h3>2. Automação sob medida</h3><p>Construímos a automação do fluxo escolhido, integrada às ferramentas que você já usa.</p></div>
+    <div class="step"><h3>3. Acompanhamento</h3><p>Monitoramos, ajustamos e evoluímos a automação conforme sua empresa cresce.</p></div>
+  </div>
+</section>
+
+<section class="cta" id="contato">
+  <h2>Pronto para parar de fazer <em>na mão</em> o que a máquina faz melhor?</h2>
+  <p>Conte para a gente qual rotina mais consome tempo da sua equipe. Respondemos com um diagnóstico direto, sem compromisso.</p>
+  <a class="btn sans" href="mailto:ultron-machine@muse.ai?subject=Diagn%C3%B3stico%20W2Corp">Pedir um diagnóstico</a>
+</section>
+
+<footer class="sans">
+  <div>W2CORP — Automação de operações</div>
+  <div>Dados, documentos e processos rodando sozinhos.</div>
+</footer>
+</body>
+</html>
